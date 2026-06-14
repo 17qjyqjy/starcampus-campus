@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#86c7f0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>表达 · V46 移动端最美版</title>
+  <link rel="preload" as="image" href="assets/hero.jpg" media="(min-width: 768px)" /><link rel="preload" as="image" href="assets/hero-m.jpg" media="(max-width: 767px)" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <button class="brand" data-action="page" data-page="home" aria-label="返回首页">
+      <b>表达</b><small>每一次表达，都是青春的回声</small>
+    </button>
+    <nav class="topnav" id="topnav" aria-label="主导航"></nav>
+    <form class="search" id="searchForm" role="search">
+      <span>⌕</span>
+      <input id="searchInput" placeholder="搜索你感兴趣的内容、帖子、用户…" autocomplete="off" />
+      <button type="button" data-action="clearSearch" aria-label="清空搜索">×</button>
+    </form>
+    <div class="top-actions">
+      <button class="iconBtn" data-action="compose" title="发布">✎</button>
+      <button class="iconBtn" data-action="page" data-page="messages" title="私信">✉<i id="msgDot">0</i></button>
+      <button class="avatarBtn" data-action="page" data-page="mine"><img src="assets/avatar.jpg" alt="头像" decoding="async"></button>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <nav class="mobileDock" id="mobileDock" aria-label="移动端导航"></nav>
+  <div class="modal" id="modal" aria-hidden="true"></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
